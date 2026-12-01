@@ -1,0 +1,106 @@
+{
+  "repo": "HP-EliteBook-Intel-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "HP EliteBook Intel",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for HP EliteBook Intel (12 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "hp",
+    "elitebook"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/HP/EliteBook/820 830 840 850 G3",
+      "slug": "hp-elitebook-820-830-840-850-g3-efi",
+      "title_en": "HP EliteBook 820 830 840 850 G3",
+      "folder": "HP-EliteBook-820-830-840-850-G3",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HP/EliteBook/820 840 850 G1",
+      "slug": "hp-elitebook-820-840-850-g1-efi",
+      "title_en": "HP EliteBook 820 840 850 G1",
+      "folder": "HP-EliteBook-820-840-850-G1",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HP/EliteBook/830 840 850 G5",
+      "slug": "hp-elitebook-830-840-850-g5-efi",
+      "title_en": "HP EliteBook 830 840 850 G5",
+      "folder": "HP-EliteBook-830-840-850-G5",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HP/EliteBook/830 840 850 G7",
+      "slug": "hp-elitebook-830-840-850-g7-efi",
+      "title_en": "HP EliteBook 830 840 850 G7",
+      "folder": "HP-EliteBook-830-840-850-G7",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HP/EliteBook/840 850 G2",
+      "slug": "hp-elitebook-840-850-g2-efi",
+      "title_en": "HP EliteBook 840 850 G2",
+      "folder": "HP-EliteBook-840-850-G2",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HP/EliteBook/840 850 G4",
+      "slug": "hp-elitebook-840-850-g4-efi",
+      "title_en": "HP EliteBook 840 850 G4",
+      "folder": "HP-EliteBook-840-850-G4",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HP/EliteBook/8470p",
+      "slug": "hp-elitebook-8470p-efi",
+      "title_en": "HP EliteBook 8470p",
+      "folder": "HP-EliteBook-8470p",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HP/EliteBook/Elite x2 1012 G2",
+      "slug": "hp-elitebook-elite-x2-1012-g2-efi",
+      "title_en": "HP EliteBook Elite x2 1012 G2",
+      "folder": "HP-EliteBook-Elite-x2-1012-G2",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HP/EliteBook/Elite x2 G4 Tablet",
+      "slug": "hp-elitebook-elite-x2-g4-tablet-efi",
+      "title_en": "HP EliteBook Elite x2 G4 Tablet",
+      "folder": "HP-EliteBook-Elite-x2-G4-Tablet",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HP/EliteBook/x360 1030 G2",
+      "slug": "hp-elitebook-x360-1030-g2-efi",
+      "title_en": "HP EliteBook x360 1030 G2",
+      "folder": "HP-EliteBook-x360-1030-G2",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HP/EliteBook/x360 1030 G3",
+      "slug": "hp-elitebook-x360-1030-g3-efi",
+      "title_en": "HP EliteBook x360 1030 G3",
+      "folder": "HP-EliteBook-x360-1030-G3",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HP/EliteBook/x360 1030 G7",
+      "slug": "hp-elitebook-x360-1030-g7-efi",
+      "title_en": "HP EliteBook x360 1030 G7",
+      "folder": "HP-EliteBook-x360-1030-G7",
+      "version": "1.0.8"
+    }
+  ]
+}
