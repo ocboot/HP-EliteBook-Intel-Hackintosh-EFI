@@ -17,18 +17,18 @@
 
 ## Supported Models
 
-- **HP EliteBook 820 830 840 850 G3** — [EFI Download](https://github.com/ocboot/HP-EliteBook-Intel-Hackintosh-EFI/releases/download/latest/HP-EliteBook-820-830-840-850-G3-EFI.7z) · [Details](https://ocboot.com/hp-elitebook-820-830-840-850-g3-efi/)
-- **HP EliteBook 820 840 850 G1** — [EFI Download](https://github.com/ocboot/HP-EliteBook-Intel-Hackintosh-EFI/releases/download/latest/HP-EliteBook-820-840-850-G1-EFI.7z) · [Details](https://ocboot.com/hp-elitebook-820-840-850-g1-efi/)
-- **HP EliteBook 830 840 850 G5** — [EFI Download](https://github.com/ocboot/HP-EliteBook-Intel-Hackintosh-EFI/releases/download/latest/HP-EliteBook-830-840-850-G5-EFI.7z) · [Details](https://ocboot.com/hp-elitebook-830-840-850-g5-efi/)
-- **HP EliteBook 830 840 850 G7** — [EFI Download](https://github.com/ocboot/HP-EliteBook-Intel-Hackintosh-EFI/releases/download/latest/HP-EliteBook-830-840-850-G7-EFI.7z) · [Details](https://ocboot.com/hp-elitebook-830-840-850-g7-efi/)
-- **HP EliteBook 840 850 G2** — [EFI Download](https://github.com/ocboot/HP-EliteBook-Intel-Hackintosh-EFI/releases/download/latest/HP-EliteBook-840-850-G2-EFI.7z) · [Details](https://ocboot.com/hp-elitebook-840-850-g2-efi/)
-- **HP EliteBook 840 850 G4** — [EFI Download](https://github.com/ocboot/HP-EliteBook-Intel-Hackintosh-EFI/releases/download/latest/HP-EliteBook-840-850-G4-EFI.7z) · [Details](https://ocboot.com/hp-elitebook-840-850-g4-efi/)
-- **HP EliteBook 8470p** — [EFI Download](https://github.com/ocboot/HP-EliteBook-Intel-Hackintosh-EFI/releases/download/latest/HP-EliteBook-8470p-EFI.7z) · [Details](https://ocboot.com/hp-elitebook-8470p-efi/)
-- **HP EliteBook Elite x2 1012 G2** — [EFI Download](https://github.com/ocboot/HP-EliteBook-Intel-Hackintosh-EFI/releases/download/latest/HP-EliteBook-Elite-x2-1012-G2-EFI.7z) · [Details](https://ocboot.com/hp-elitebook-elite-x2-1012-g2-efi/)
-- **HP EliteBook Elite x2 G4 Tablet** — [EFI Download](https://github.com/ocboot/HP-EliteBook-Intel-Hackintosh-EFI/releases/download/latest/HP-EliteBook-Elite-x2-G4-Tablet-EFI.7z) · [Details](https://ocboot.com/hp-elitebook-elite-x2-g4-tablet-efi/)
-- **HP EliteBook x360 1030 G2** — [EFI Download](https://github.com/ocboot/HP-EliteBook-Intel-Hackintosh-EFI/releases/download/latest/HP-EliteBook-x360-1030-G2-EFI.7z) · [Details](https://ocboot.com/hp-elitebook-x360-1030-g2-efi/)
-- **HP EliteBook x360 1030 G3** — [EFI Download](https://github.com/ocboot/HP-EliteBook-Intel-Hackintosh-EFI/releases/download/latest/HP-EliteBook-x360-1030-G3-EFI.7z) · [Details](https://ocboot.com/hp-elitebook-x360-1030-g3-efi/)
-- **HP EliteBook x360 1030 G7** — [EFI Download](https://github.com/ocboot/HP-EliteBook-Intel-Hackintosh-EFI/releases/download/latest/HP-EliteBook-x360-1030-G7-EFI.7z) · [Details](https://ocboot.com/hp-elitebook-x360-1030-g7-efi/)
+- **HP EliteBook 820 830 840 850 G3** — [EFI Download](https://github.com/ocboot/HP-EliteBook-Intel-Hackintosh-EFI/releases/download/latest/HP-EliteBook-820-830-840-850-G3-EFI.7z) · [Details](https://ocboot.com/hp-elitebook-820-830-840-850-g3-hackintosh-efi/)
+- **HP EliteBook 820 840 850 G1** — [EFI Download](https://github.com/ocboot/HP-EliteBook-Intel-Hackintosh-EFI/releases/download/latest/HP-EliteBook-820-840-850-G1-EFI.7z) · [Details](https://ocboot.com/hp-elitebook-820-840-850-g1-hackintosh-efi/)
+- **HP EliteBook 830 840 850 G5** — [EFI Download](https://github.com/ocboot/HP-EliteBook-Intel-Hackintosh-EFI/releases/download/latest/HP-EliteBook-830-840-850-G5-EFI.7z) · [Details](https://ocboot.com/hp-elitebook-830-840-850-g5-hackintosh-efi/)
+- **HP EliteBook 830 840 850 G7** — [EFI Download](https://github.com/ocboot/HP-EliteBook-Intel-Hackintosh-EFI/releases/download/latest/HP-EliteBook-830-840-850-G7-EFI.7z) · [Details](https://ocboot.com/hp-elitebook-830-840-850-g7-hackintosh-efi/)
+- **HP EliteBook 840 850 G2** — [EFI Download](https://github.com/ocboot/HP-EliteBook-Intel-Hackintosh-EFI/releases/download/latest/HP-EliteBook-840-850-G2-EFI.7z) · [Details](https://ocboot.com/hp-elitebook-840-850-g2-hackintosh-efi/)
+- **HP EliteBook 840 850 G4** — [EFI Download](https://github.com/ocboot/HP-EliteBook-Intel-Hackintosh-EFI/releases/download/latest/HP-EliteBook-840-850-G4-EFI.7z) · [Details](https://ocboot.com/hp-elitebook-840-850-g4-hackintosh-efi/)
+- **HP EliteBook 8470p** — [EFI Download](https://github.com/ocboot/HP-EliteBook-Intel-Hackintosh-EFI/releases/download/latest/HP-EliteBook-8470p-EFI.7z) · [Details](https://ocboot.com/hp-elitebook-8470p-hackintosh-efi/)
+- **HP EliteBook Elite x2 1012 G2** — [EFI Download](https://github.com/ocboot/HP-EliteBook-Intel-Hackintosh-EFI/releases/download/latest/HP-EliteBook-Elite-x2-1012-G2-EFI.7z) · [Details](https://ocboot.com/hp-elitebook-elite-x2-1012-g2-hackintosh-efi/)
+- **HP EliteBook Elite x2 G4 Tablet** — [EFI Download](https://github.com/ocboot/HP-EliteBook-Intel-Hackintosh-EFI/releases/download/latest/HP-EliteBook-Elite-x2-G4-Tablet-EFI.7z) · [Details](https://ocboot.com/hp-elitebook-elite-x2-g4-tablet-hackintosh-efi/)
+- **HP EliteBook x360 1030 G2** — [EFI Download](https://github.com/ocboot/HP-EliteBook-Intel-Hackintosh-EFI/releases/download/latest/HP-EliteBook-x360-1030-G2-EFI.7z) · [Details](https://ocboot.com/hp-elitebook-x360-1030-g2-hackintosh-efi/)
+- **HP EliteBook x360 1030 G3** — [EFI Download](https://github.com/ocboot/HP-EliteBook-Intel-Hackintosh-EFI/releases/download/latest/HP-EliteBook-x360-1030-G3-EFI.7z) · [Details](https://ocboot.com/hp-elitebook-x360-1030-g3-hackintosh-efi/)
+- **HP EliteBook x360 1030 G7** — [EFI Download](https://github.com/ocboot/HP-EliteBook-Intel-Hackintosh-EFI/releases/download/latest/HP-EliteBook-x360-1030-G7-EFI.7z) · [Details](https://ocboot.com/hp-elitebook-x360-1030-g7-hackintosh-efi/)
 
 ## Installation Guide
 
